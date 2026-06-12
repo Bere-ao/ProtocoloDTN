@@ -1,0 +1,6 @@
+message_id,src,dst,delivered_time,delivered_flag,num_hops,delivery_ratio,mean_latency,protocolo,escenario
+bundle_0_1764712311,Tierra,Luna,1.7284371852874756,1,3,100.0,1.1553521156311035,Epidemic,Estable
+bundle_1_1764712312,Tierra,Luna,1.4390106201171875,1,3,100.0,1.1553521156311035,Epidemic,Estable
+bundle_2_1764712312,Tierra,Luna,1.1553332805633545,1,3,100.0,1.1553521156311035,Epidemic,Estable
+bundle_3_1764712312,Tierra,Luna,0.869699239730835,1,3,100.0,1.1553521156311035,Epidemic,Estable
+bundle_4_1764712313,Tierra,Luna,0.584280252456665,1,3,100.0,1.1553521156311035,Epidemic,Estable
